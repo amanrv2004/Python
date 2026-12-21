@@ -1,0 +1,13 @@
+ Data types - 1. BuiltIn, 2. User-define
+
+1. BuiltIn = 1. Numeric ->  int , float, complex
+             2. String -> charater , words, text
+             3. Boolean -> True/False
+             4. Sequence -> List, Tuple, Range
+             5. Mapping 
+             6. Set
+             7. Binary
+             8. None
+
+
+2. User Define = 1. 
